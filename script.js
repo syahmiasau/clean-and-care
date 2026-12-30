@@ -40,10 +40,24 @@ $('#tahun').textContent = new Date().getFullYear();
 const menu = $('#menu'), menuBtn = $('.menu-btn');
 const setMenu = o => { menu.classList.toggle('open', o); menuBtn.setAttribute('aria-expanded', o); menuBtn.textContent = o ? 'Tutup' : 'Menu'; };
 menuBtn.onclick = () => setMenu(!menu.classList.contains('open'));
+// Submenu servis
+const drop = $('.drop'), dropBtn = $('.drop button');
+const setDrop = o => { drop.classList.toggle('open', o); dropBtn.setAttribute('aria-expanded', o); };
+dropBtn.onclick = () => setDrop(!drop.classList.contains('open'));
+document.addEventListener('click', e => { if (!drop.contains(e.target)) setDrop(false); });
+drop.addEventListener('keydown', e => { if (e.key === 'Escape' && drop.classList.contains('open')) { e.stopPropagation(); setDrop(false); dropBtn.focus(); } });
 menu.addEventListener('click', e => e.target.closest('a') && setMenu(false));
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
 
-// ---- Kalkulator ----
+// ---- Borang pertanyaan ----
+$('#tanya').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = e.target.elements, n = t.nama.value.trim();
+  window.open(waLink(`Hai Clean & Care${n ? `, saya ${n}` : ''}.\n\n${t.mesej.value.trim()}`), '_blank', 'noopener');
+});
+
+// ---- Kalkulator (laman utama sahaja) ----
+if ($('#calc')) {
 const f = $('#calc').elements;
 const rm = n => 'RM' + Math.round(n).toLocaleString('en-MY');
 function isiJenis() {
@@ -93,7 +107,10 @@ $('#calc').addEventListener('submit', e => {
   ].filter(b => b || b === '');
   window.open(waLink(baris.filter((b, i) => b || i === 1).join('\n')), '_blank', 'noopener');
 });
+const minta = new URLSearchParams(location.search).get('servis');
+if ([...f.servis.options].some(o => o.value === minta)) f.servis.value = minta;
 isiJenis();
+}
 
 // ---- Tab harga ----
 const tabs = [...document.querySelectorAll('[role=tab]')];
@@ -108,6 +125,7 @@ tabs.forEach((t, i) => {
 
 // ---- Tingkap berhabuk di bahagian atas ----
 (() => {
+  if (!$('.pane')) return;
   const pane = $('.pane'), cv = pane.querySelector('canvas'), cloth = $('.cloth'), cap = $('.window figcaption');
   const siap = () => { cap.textContent = 'Bersih & kemas sentiasa.'; };
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) { cv.remove(); siap(); return; }

@@ -14,17 +14,21 @@
 <link rel="canonical" href="https://syahmiasau.github.io/clean-and-care/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/alegreya-sans-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Clean & Care", "url": "https://syahmiasau.github.io/clean-and-care/", "image": "https://syahmiasau.github.io/clean-and-care/assets/og.jpg", "telephone": "+60148138485", "email": "cleanandcare@gmail.com", "areaServed": ["Klang", "Shah Alam", "Selangor"]}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#utama">Terus ke kandungan</a>
 
+<div class="bar-top"><div class="wrap">
+  <a href="tel:+60148138485">014-813 8485</a><a href="mailto:cleanandcare@gmail.com">cleanandcare@gmail.com</a><span>Klang, Shah Alam dan kawasan terpilih di Selangor</span>
+</div></div>
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#utama"><img src="assets/logo.webp" width="900" height="567" alt="Clean &amp; Care, laman utama"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" aria-label="Menu utama">
-      <a href="#servis">Servis</a>
+      <div class="drop"><button type="button" aria-expanded="false" aria-controls="sub">Servis</button><div id="sub"><a href="pembersihan-rumah.html">Pembersihan rumah</a><a href="pembersihan-pejabat.html">Pembersihan pejabat</a><a href="deep-cleaning.html">Deep cleaning</a><a href="selepas-renovasi.html">Selepas renovasi</a><a href="pakej-langganan.html">Pakej langganan</a></div></div>
       <a href="#harga">Harga</a>
       <a href="#cara">Cara kami bekerja</a>
       <a href="#tentang">Tentang kami</a>
@@ -82,17 +86,25 @@
   </section>
 
   <section id="servis" class="sec">
-    <div class="wrap split">
-      <div class="side">
-        <h2>Apa yang kami cuci</h2>
-        <p>Servis sekali datang, pembersihan mendalam atau lawatan berjadual. Pilih satu untuk lihat anggaran harganya.</p>
-      </div>
-      <ul class="services">
-        <li><div><h3>Pembersihan rumah</h3><p>Ruang tamu, bilik tidur, dapur, tandas dan permukaan perabot, termasuk vacuum dan mop lantai.</p></div><a href="#anggaran" data-pick="rumah"><b>Dari RM160</b>Kira harga rumah</a></li>
-        <li><div><h3>Pembersihan pejabat</h3><p>Ruang kerja, meja, bilik mesyuarat, pantry, tandas, ruang tetamu dan tong sampah.</p></div><a href="#anggaran" data-pick="pejabat"><b>Dari RM180</b>Kira harga pejabat</a></li>
-        <li><div><h3>Deep cleaning</h3><p>Lebih terperinci untuk dapur, tandas, jubin, kipas yang mudah dicapai dan tingkap dalaman.</p></div><a href="#anggaran" data-pick="deep"><b>Dari RM350</b>Kira harga deep cleaning</a></li>
-        <li><div><h3>Selepas renovasi</h3><p>Buang habuk dan sisa ringan, lap permukaan, tingkap dan lantai. Sisa binaan berat dinilai berasingan.</p></div><a href="#anggaran" data-pick="reno"><b>Dari RM450</b>Kira harga renovasi</a></li>
-        <li><div><h3>Pakej langganan</h3><p>Lawatan berjadual setiap bulan untuk rumah atau pejabat, mengikut skop yang dipersetujui.</p></div><a href="#anggaran" data-pick="langganan"><b>Dari RM320 sebulan</b>Pilih pakej bulanan</a></li>
+    <div class="wrap">
+      <h2>Apa yang kami cuci</h2>
+      <p class="intro">Servis sekali datang, pembersihan mendalam atau lawatan berjadual. Buka satu servis untuk lihat skop penuhnya.</p>
+      <ul class="cards">
+        <li><a class="pic" href="pembersihan-rumah.html" tabindex="-1" aria-hidden="true"><img src="assets/servis/rumah.svg" width="480" height="320" alt="" loading="lazy"></a>
+          <h3><a href="pembersihan-rumah.html">Pembersihan rumah</a></h3><p>Ruang tamu, bilik tidur, dapur, tandas dan permukaan perabot, termasuk vacuum dan mop lantai.</p>
+          <p class="cost"><b>Dari RM160</b><a href="#anggaran" data-pick="rumah">Kira harga</a></p></li>
+        <li><a class="pic" href="pembersihan-pejabat.html" tabindex="-1" aria-hidden="true"><img src="assets/servis/pejabat.svg" width="480" height="320" alt="" loading="lazy"></a>
+          <h3><a href="pembersihan-pejabat.html">Pembersihan pejabat</a></h3><p>Ruang kerja, meja, bilik mesyuarat, pantry, tandas, ruang tetamu dan tong sampah.</p>
+          <p class="cost"><b>Dari RM180</b><a href="#anggaran" data-pick="pejabat">Kira harga</a></p></li>
+        <li><a class="pic" href="deep-cleaning.html" tabindex="-1" aria-hidden="true"><img src="assets/servis/deep.svg" width="480" height="320" alt="" loading="lazy"></a>
+          <h3><a href="deep-cleaning.html">Deep cleaning</a></h3><p>Lebih terperinci untuk dapur, tandas, jubin, kipas yang mudah dicapai dan tingkap dalaman.</p>
+          <p class="cost"><b>Dari RM350</b><a href="#anggaran" data-pick="deep">Kira harga</a></p></li>
+        <li><a class="pic" href="selepas-renovasi.html" tabindex="-1" aria-hidden="true"><img src="assets/servis/renovasi.svg" width="480" height="320" alt="" loading="lazy"></a>
+          <h3><a href="selepas-renovasi.html">Selepas renovasi</a></h3><p>Buang habuk dan sisa ringan, lap permukaan, tingkap dan lantai.</p>
+          <p class="cost"><b>Dari RM450</b><a href="#anggaran" data-pick="reno">Kira harga</a></p></li>
+        <li><a class="pic" href="pakej-langganan.html" tabindex="-1" aria-hidden="true"><img src="assets/servis/langganan.svg" width="480" height="320" alt="" loading="lazy"></a>
+          <h3><a href="pakej-langganan.html">Pakej langganan</a></h3><p>Lawatan berjadual setiap bulan untuk rumah atau pejabat.</p>
+          <p class="cost"><b>Dari RM320 sebulan</b><a href="#anggaran" data-pick="langganan">Kira harga</a></p></li>
       </ul>
     </div>
   </section>
@@ -197,6 +209,18 @@
     </div>
   </section>
 
+  <section id="alat" class="sec">
+    <div class="wrap">
+      <h2>Apa yang kami bawa</h2>
+      <p class="intro">Peralatan dipilih mengikut jenis permukaan dan skop kerja. Anda sediakan akses air dan elektrik.</p>
+      <ul class="rail"><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M44 78c26-6 14-60 34-66" class="l"/><rect x="12" y="58" width="42" height="28" rx="13" fill="#0a5fc0"/><circle cx="22" cy="88" r="6" fill="#0b2a66"/><circle cx="46" cy="88" r="6" fill="#0b2a66"/><path d="M78 12v66" class="l"/><path fill="#ff7a1a" d="M64 78h28v10H64z"/></svg>Vacuum</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6v56" class="l"/><path fill="#0a5fc0" d="M34 58h32v9H34z"/><path fill="#fff" stroke="#6d87ab" stroke-width="2" d="M34 67h32l8 26H26z"/><path d="m42 68-5 24M50 68v24M58 68l5 24" stroke="#6d87ab" stroke-width="2"/></svg>Mop</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 40c2-38 54-38 56 0" class="l"/><path fill="#0a5fc0" d="M20 40h60l-7 52H27z"/><path fill="#7cc8ff" d="M16 36h68v9H16z"/><path fill="#ffd90f" d="M56 34h20v28c-7 5-13-3-20 1z"/></svg>Baldi</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#ffd90f" d="M14 34h60v50H14z"/><path fill="#0a6fd8" d="M26 22h60v50H26z"/><path d="M34 32h44M34 62h44" stroke="#fff" stroke-width="3"/></svg>Kain microfiber</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="16" y="34" width="68" height="20" rx="10" fill="#ff7a1a"/><path d="M24 54v24M33 54v24M42 54v24M51 54v24M60 54v24M69 54v24M77 54v24" stroke="#0b2a66" stroke-width="5"/></svg>Berus</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#0b2a66" d="M8 18h84v8H8z"/><path fill="#0a6fd8" d="M12 26h76v9H12z"/><path fill="#ffd90f" d="M44 35h12v56H44z"/></svg>Squeegee</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#0a5fc0" d="M34 40h30l8 14v38H28V54z"/><path fill="#0b2a66" d="M40 24h20v16H40z"/><path fill="#ff7a1a" d="M26 12h40v12H26z"/><path fill="#fff" d="M34 60h32v18H34z"/></svg>Bahan pencuci</li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#4fa81f" d="M32 92V56L20 42c-4-6 4-12 9-7l9 9V16c0-7 9-7 9 0v18V10c0-7 9-7 9 0v24V14c0-7 9-7 9 0v24V24c0-6 8-6 8 0v34l-7 14v20z"/><path fill="#8ccf5a" d="M30 82h38v10H30z"/></svg>Sarung tangan</li></ul>
+      <div class="safe">
+        <h3>Cara kami menjaga keselamatan</h3>
+        <ul><li>Kain dan peralatan tandas diasingkan daripada dapur dan ruang umum.</li><li>Bahan kimia digunakan mengikut label dan tidak dicampur.</li><li>Bahan kimia disimpan dalam bekas berlabel, jauh daripada kanak-kanak dan makanan.</li><li>Kerosakan sedia ada dicatat sebelum kerja bermula, jika berkaitan.</li></ul>
+      </div>
+    </div>
+  </section>
+
   <section id="tentang" class="sec">
     <div class="wrap split">
       <div class="side">
@@ -216,6 +240,18 @@
     </div>
   </section>
 
+  <section id="kawasan" class="sec kawasan">
+    <div class="wrap split">
+      <div class="side"><h2>Siapa yang kami bantu</h2><p>Kawasan utama kami ialah Klang dan Shah Alam. Lokasi lain di Selangor bergantung pada jadual dan jarak.</p><a class="btn" data-wa="Hai Clean &amp; Care, adakah kawasan saya dilayan? Lokasi saya: " href="https://wa.me/60148138485">Semak kawasan saya</a></div>
+      <ul class="who">
+        <li><h3>Rumah dan kondominium</h3><p>Pemilik rumah, penyewa dan pemilik kondominium.</p><a href="pembersihan-rumah.html">Lihat pembersihan rumah</a></li>
+        <li><h3>Pejabat</h3><p>Pejabat kecil dan sederhana, firma profesional dan ruang kerja bersama.</p><a href="pembersihan-pejabat.html">Lihat pembersihan pejabat</a></li>
+        <li><h3>Kedai dan showroom</h3><p>Premis perniagaan yang menerima pelanggan setiap hari.</p><a href="pakej-langganan.html">Lihat pakej berjadual</a></li>
+        <li><h3>Rumah baru siap renovasi</h3><p>Pemilik yang mahu habuk dan sisa ringan dibersihkan.</p><a href="selepas-renovasi.html">Lihat servis selepas renovasi</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="soalan" class="sec faq">
     <div class="wrap split">
       <div class="side"><h2>Soalan lazim</h2><p>Tidak jumpa jawapannya? <a data-wa="Hai Clean &amp; Care, saya ada soalan." href="https://wa.me/60148138485">Tanya di WhatsApp</a>.</p></div>
@@ -232,18 +268,26 @@
   </section>
 </main>
 
-<footer>
+<footer id="hubungi">
   <div class="wrap foot">
-    <div><h2>Bila nak kami datang?</h2><a class="btn" href="#anggaran">Kira harga saya</a></div>
-    <address>
-      <a href="tel:+60148138485">014-813 8485</a>
-      <a href="mailto:cleanandcare@gmail.com">cleanandcare@gmail.com</a>
-      <span>Klang, Shah Alam dan kawasan terpilih di Selangor</span>
-    </address>
+    <div>
+      <h2>Bila nak kami datang?</h2>
+      <address>
+        <a href="tel:+60148138485">014-813 8485</a>
+        <a href="mailto:cleanandcare@gmail.com">cleanandcare@gmail.com</a>
+        <span>Klang, Shah Alam dan kawasan terpilih di Selangor</span>
+      </address>
+    </div>
+    <nav class="foot-nav" aria-label="Servis"><h3>Servis</h3><a href="pembersihan-rumah.html">Pembersihan rumah</a><a href="pembersihan-pejabat.html">Pembersihan pejabat</a><a href="deep-cleaning.html">Deep cleaning</a><a href="selepas-renovasi.html">Selepas renovasi</a><a href="pakej-langganan.html">Pakej langganan</a><a href="#harga">Senarai harga</a><a href="#soalan">Soalan lazim</a></nav>
+    <form id="tanya"><h3>Tanya kami</h3>
+      <label>Nama<input name="nama" autocomplete="name" maxlength="60"></label>
+      <label>Soalan anda<textarea name="mesej" rows="3" maxlength="500" required></textarea></label>
+      <button class="btn" type="submit">Tanya melalui WhatsApp</button>
+    </form>
     <p class="small">© <span id="tahun">2026</span> Clean &amp; Care. Harga di laman ini ialah anggaran dan disahkan selepas penilaian skop.</p>
   </div>
 </footer>
-<a class="wa" data-wa="Hai Clean &amp; Care, saya ingin membuat tempahan." href="https://wa.me/60148138485">WhatsApp kami</a>
+<div class="quick"><a class="q-tel" href="tel:+60148138485">Telefon</a><a class="q-wa" data-wa="Hai Clean &amp; Care, saya ingin membuat tempahan." href="https://wa.me/60148138485">WhatsApp</a></div>
 <script src="script.js"></script>
 </body>
 </html>
